@@ -12,7 +12,7 @@ Kitten Library is written in C and licensed under the BSD 2-Clause license.
 
 ## Benchmarks
 
-Kitten was tested using the [fork](https://github.com/FedNazar/lzbench) of [lzbench](https://github.com/inikep/lzbench) 1.8
+Kitten was tested using the [fork](https://github.com/FedNazar/lzbench/tree/kitten-original) of [lzbench](https://github.com/inikep/lzbench) 1.8
 with Kitten support on the system with AMD Ryzen 7 5800H CPU at 4.4 GHz, 16 GB of RAM and
 Windows 11 23H2 64-bit on one CPU core.
 
